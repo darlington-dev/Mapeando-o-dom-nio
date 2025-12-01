@@ -1,0 +1,30 @@
+1. Entidades de Domínio
+Estas são as "coisas" ou objetos principais que o sistema precisa armazenar e gerenciar.
+Produto: O item central do sistema.
+Detalhes extraídos: Deve possuir ID único, tamanho e cor.
+Estoque: O registro da quantidade física dos produtos.
+Detalhes extraídos: Inclui a definição de "Quantidade Mínima" e o histórico de movimentações.
+Venda: O registro da saída de produtos.
+
+Detalhes extraídos: Necessário para calcular lucro e identificar produtos mais vendidos ("best-sellers").
+Ordem de Compra: O pedido de reabastecimento de produtos.
+Detalhes extraídos: Pode ser gerada automaticamente.
+Fornecedor: A entidade externa que fornece os produtos.
+Detalhes extraídos: Necessário para a integração de prazos de entrega.
+Alerta / Notificação: O aviso gerado pelo sistema.
+Detalhes extraídos: Pode ser via e-mail ou interno no sistema.
+
+2. Casos de Uso (Ações)
+Estas são as funcionalidades e interações que o sistema deve permitir.
+Gerenciamento e Configuração
+Rastrear Produto Individualmente: Localizar um produto específico pelo seu ID único.
+Definir Quantidade Mínima de Estoque: Configurar o limite (gatilho) para alertas de escassez.
+Gerenciar Detalhes do Produto: Adicionar características como tamanho e cor.
+Monitoramento e Alertas
+Receber Alerta de Estoque Baixo: O sistema notifica (via E-mail e Painel) quando o mínimo é atingido.
+Visualizar Histórico de Vendas: Consultar quantidades vendidas, lucro e performance por período.
+Visualizar Tendências de Estoque: Analisar o histórico de movimentação para tomada de decisão.
+Automação e Integração
+Gerar Ordem de Compra Automaticamente: O sistema cria pedidos baseados no estoque mínimo e tendências de venda.
+Integrar com Fornecedores: Conectar o sistema para receber atualizações de prazos de entrega.
+Visualizar Prazos de Entrega: Acompanhar quando as novas remessas chegarão (via atualização automática).
